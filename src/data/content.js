@@ -119,7 +119,7 @@
 //   stats: [
 //     { v: 24, suffix: '×7', l: 'Monitoring and escalation coverage' },
 //     { v: 8, suffix: '', l: 'Infrastructure disciplines under one agreement' },
-//     { v: 23, suffix: '', l: 'Global OEM partnerships' },
+//     { v: 24, suffix: '', l: 'Global OEM partnerships' },
 //     { v: 1, suffix: '', l: 'Point of accountability for the whole estate' },
 //   ],
 // };
@@ -338,7 +338,7 @@
 // export const proof = [
 //   { v: '100%', l: 'of engagements led by senior engineers' },
 //   { v: '24×7', l: 'monitoring and escalation coverage' },
-//   { v: '23', l: 'global OEM partnerships' },
+//   { v: '24', l: 'global OEM partnerships' },
 //   { v: '1', l: 'point of accountability, always' },
 // ];
 
@@ -440,6 +440,7 @@
 //     label: 'Servers & AI Infrastructure',
 //     items: [
 //       { name: 'Supermicro', logo: P('supermicro') },
+//       { name: 'Gigabyte', logo: P('gigabyte') },
 //       { name: 'Dell Technologies', logo: P('dell-technologies') },
 //       { name: 'Hewlett Packard Enterprise', logo: P('hewlett-packard-enterprise') },
 //       { name: 'Lenovo', logo: P('lenovo') },
@@ -497,6 +498,8 @@
 //   ],
 // };
 
+
+
 // src/data/content.js
 /* =====================================================================
    SITE CONTENT
@@ -519,15 +522,29 @@ export const brand = {
   tagline: 'Engineering the systems your business runs on.',
   email: 'info@karpexa.com',
   phone: '+91 96067 51633',
+
   address: {
     line1: 'No. 1190/1, FD 191, 4th Floor',
-    line2: 'HSR Layout, Sector 3, 22nd Cross Road',
+    line2: '22nd Cross Road, Sector 3, HSR Layout',
     city: 'Bengaluru',
     region: 'Karnataka',
     postal: '560102',
     country: 'IN',
     countryName: 'India',
   },
+
+  mapUrl: 'https://www.google.com/maps?q=No:1190/1,+Fourth+Floor,+WBB+Office+-+Coworking+Space+%26+Virtual+Office+Bangalore,+Sector+3,+HSR+Layout,+Bengaluru,+Karnataka+560102&ftid=0x3bae155c6b7230d1:0xf4ddd6916af5edc8&entry=gps&shh=CAE&lucs=,94231188,100821559,100809208,100849095,100838877,121816461,100798797,100848091&g_ep=CAISEjI2LjUwLjEuMDM3NjU0Mjg2MBgAIIgnKk8sOTQyMzExODgsMTAwODIxNTU5LDEwMDgwOTIwOCwxMDA4NDkwOTUsMTAwODM4ODc3LDEyMTgxNjQ2MSwxMDA3OTg3OTcsMTAwODQ4MDkxQgJJTg%3D%3D&skid=26568b78-75bb-4aea-a422-96ccfe10f6c0&g_st=iw',
+
+  officeHours: [
+    { day: 'Monday', time: '10 AM – 8 PM' },
+    { day: 'Tuesday', time: '10 AM – 8 PM' },
+    { day: 'Wednesday', time: '10 AM – 8 PM' },
+    { day: 'Thursday', time: '10 AM – 8 PM' },
+    { day: 'Friday', time: '10 AM – 8 PM' },
+    { day: 'Saturday', time: 'Closed' },
+    { day: 'Sunday', time: 'Closed' },
+  ],
+
   founded: '2025',
 };
 
@@ -802,8 +819,8 @@ export const commitments = [
    --------------------------------------------------------------------- */
 export const customersShowcase = {
   eyebrow: 'Our customers',
-  heading: 'Names that don\u2019t take chances on technology',
-  sub: 'From global semiconductor and technology leaders to India\u2019s defence, aerospace and research institutions — organisations that vet their technology partners as carefully as their technology.',
+  heading: 'Names that don’t take chances on technology',
+  sub: 'From global semiconductor and technology leaders to India’s defence, aerospace and research institutions — organisations that vet their technology partners as carefully as their technology.',
   logos: [
     { name: 'Aegis', logo: '/customers/aegis.png' },
     { name: 'Aon', logo: '/customers/aon.png' },
@@ -911,7 +928,7 @@ export const ourWork = {
 /* Compact teaser shown on the Home page, just below the About band. */
 export const ourWorkTeaser = {
   eyebrow: 'Our Work',
-  heading: 'Built for the workloads that can\u2019t fail',
+  heading: 'Built for the workloads that can’t fail',
   sub: 'From GPU clusters to government-grade storage — see the domains and organisations we build for.',
   cards: [
     { k: '01', title: 'GPU & AI Infrastructure', text: 'High-performance GPU servers and compute platforms for AI, deep learning and simulation.' },
@@ -926,7 +943,7 @@ export const ourWorkTeaser = {
 export const partnersIntro = {
   eyebrow: 'Partner ecosystem',
   heading: 'Powered by global OEM leaders. Driven by Karpexa excellence.',
-  sub: 'Delivering enterprise-class servers, AI infrastructure, storage, cybersecurity, networking and end-user computing solutions through trusted partnerships with the world\u2019s leading technology brands.',
+  sub: 'Delivering enterprise-class servers, AI infrastructure, storage, cybersecurity, networking and end-user computing solutions through trusted partnerships with the world’s leading technology brands.',
 };
 
 /* Real OEM logos live in /public/partners as trimmed PNGs. */
@@ -934,6 +951,7 @@ const P = (file) => `/partners/${file}.png`;
 /* Customer/client logos live in /public/customers as trimmed PNGs —
    drop your customers/ folder into public/ with these exact filenames. */
 const C = (file) => `/customers/${file}.png`;
+
 export const partnerGroups = [
   {
     label: 'Servers & AI Infrastructure',
