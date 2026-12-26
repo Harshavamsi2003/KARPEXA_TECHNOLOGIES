@@ -1,3 +1,4 @@
+// // src/components/Footer.jsx
 // import { Link } from 'react-router-dom';
 // import { brand, footerLinks } from '../data/content';
 // import '../styles/footer.css';
@@ -27,10 +28,7 @@
 //             <Link to="/" className="foot__brand" aria-label={`${brand.full} home`}>
 //               <Mark /><span>{brand.name}</span>
 //             </Link>
-//             <p className="foot__pitch">
-//               {brand.full} designs, delivers and operates enterprise technology estates —
-//               infrastructure, cloud, security and the people who keep them running.
-//             </p>
+//             <p className="foot__pitch">{brand.tagline}</p>
 //           </div>
 
 //           {Object.entries(footerLinks).map(([heading, links]) => (
@@ -76,6 +74,7 @@
 // }
 
 
+
 // src/components/Footer.jsx
 import { Link } from 'react-router-dom';
 import { brand, footerLinks } from '../data/content';
@@ -91,7 +90,6 @@ const Mark = () => (
     style={{ width: 32, height: 32, objectFit: 'contain', display: 'block' }}
   />
 );
-
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -123,11 +121,30 @@ export default function Footer() {
             <div className="foot__contact">
               <a href={`mailto:${brand.email}`}>{brand.email}</a>
               <a href={`tel:${brand.phone.replace(/\s/g, '')}`}>{brand.phone}</a>
+
               <address>
                 {brand.address.line1}<br />
                 {brand.address.line2}<br />
-                {brand.address.city} {brand.address.postal}
+                {brand.address.city}, {brand.address.postal}
               </address>
+
+              <a
+                href={brand.mapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View office location
+              </a>
+
+              <div>
+                <strong>Office Hours</strong>
+                {brand.officeHours.map((item) => (
+                  <p key={item.day}>
+                    {item.day}: {item.time}
+                  </p>
+                ))}
+              </div>
+
               <span className="status"><span className="status__dot" />Support desk online</span>
             </div>
           </div>
